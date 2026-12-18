@@ -3,6 +3,8 @@ A dual-security door lock system using Arduino, Fingerprint Sensor, and 4x4 Keyp
 
 #  Biometric & Keypad Security Door Lock
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Fingerprint-Keypad-Door-Lock-System- guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/fingerprint-keypad-door-lock-system/).
+
 This project is an **Arduino-based Dual Security System** designed to control a door lock using two authentication methods:
 1. **Biometric Scan:** Using an Optical Fingerprint Sensor.
 2. **Passcode:** Using a 4x4 Matrix Keypad.
@@ -116,3 +118,7 @@ Once fingerprints are enrolled, upload the main lock code.
 * **Unlock via Password:** Type `1234` (Default) on the keypad and press **`#`**.
 * **Clear Input:** Press **`*`** to clear typed digits.
 * **Alerts:** If a wrong password or unregistered finger is detected, the **Buzzer** will beep, and the LCD will show an error.
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
